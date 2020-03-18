@@ -5,4 +5,4 @@ Langkah - langkah melakukan installasi nodeJS pada windows 10 :
 1. Download installer NodeJS di https://nodejs.org/download/
 2. Jalankan file msi yang sudah di download.
 3. Ikuti petunjuk dan tunggu sampai installasi selesai.
-![](![nodejs](https://user-images.githubusercontent.com/62323154/76934834-7f135780-6922-11ea-91d7-668c8c8b9731.PNG))
+(https://user-images.githubusercontent.com/62323154/76934834-7f135780-6922-11ea-91d7-668c8c8b9731.PNG)
