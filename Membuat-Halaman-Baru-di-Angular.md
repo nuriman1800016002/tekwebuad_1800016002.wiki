@@ -9,6 +9,9 @@
 
 
 4. kemudian Buat object baru
+![4](https://user-images.githubusercontent.com/62323154/77917843-3e71f180-72c5-11ea-9830-101000ece52e.PNG)
+
+5. Kemudian buat router untuk mengarahkan halaman home ke halamanya sendiri.
 
 
  
