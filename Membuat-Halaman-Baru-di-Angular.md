@@ -12,6 +12,6 @@
 ![4](https://user-images.githubusercontent.com/62323154/77917843-3e71f180-72c5-11ea-9830-101000ece52e.PNG)
 
 5. Kemudian buat router untuk mengarahkan halaman home ke halamanya sendiri.
-
+![5](https://user-images.githubusercontent.com/62323154/77918678-6b72d400-72c6-11ea-8137-5f1843a4e859.PNG)
 
  
